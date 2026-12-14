@@ -1,4 +1,4 @@
-FROM public.ecr.aws/lambda/provided:al2023@sha256:be02f0cb56f964be80b71cf89726f9a9814cc9f85030b1823732abea07924693
+FROM public.ecr.aws/lambda/provided:al2023@sha256:41a214264b02286fd7089b663319aecb300e999cc2528c4a1b83d22a97762364
 
 RUN dnf install -y unzip wget && \
     wget "https://github.com/buildkite/buildkite-agent-metrics/releases/latest/download/handler.zip" && \
