@@ -5,7 +5,7 @@ type inMemoryProvider struct {
 	Token string
 }
 
-// NewInMemory constructs a Buildkite API token provider backed by a in-memory string.
+// NewInMemory constructs a Buildkite API token provider backed by an in-memory string.
 func NewInMemory(token string) (Provider, error) {
 	return &inMemoryProvider{Token: token}, nil
 }

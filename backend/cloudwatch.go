@@ -99,7 +99,7 @@ func (cb *CloudWatchBackend) Collect(r *collector.Result) error {
 	for name, c := range r.Queues {
 		queueDimensions := append([]types.Dimension(nil), dimensions...)
 
-		// Add an queue dimension
+		// Add a queue dimension
 		queueDimensions = append(queueDimensions,
 			types.Dimension{Name: aws.String("Queue"), Value: aws.String(name)},
 		)
