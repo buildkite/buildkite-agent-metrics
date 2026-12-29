@@ -25,11 +25,11 @@ type secretsManagerProvider struct {
 	JSONKey  string
 }
 
-// WithSecretsManagerJSONSecret instructs SecretsManager Buidlkite token provider that the token is stored within a JSON
+// WithSecretsManagerJSONSecret instructs SecretsManager Buildkite token provider that the token is stored within a JSON
 // payload. The key parameter specifies the JSON field holding the secret value within the JSON blob.
 //
 // This configuration option works for both AWS supported secret formats (SecretString and SecretBinary). However, for
-// the later case, the binary payload must be a valid JSON document containing the 'key' field.
+// the latter case, the binary payload must be a valid JSON document containing the 'key' field.
 func WithSecretsManagerJSONSecret(key string) SecretsManagerOpt {
 	return func(provider *secretsManagerProvider) error {
 		provider.JSONKey = key

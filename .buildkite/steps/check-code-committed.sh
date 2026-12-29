@@ -2,7 +2,7 @@
 
 set -euf
 
-echo --- :go: Checking go mod tidyness
+echo --- :go: Checking go mod tidiness
 go mod tidy
 if ! git diff --no-ext-diff --exit-code; then
   echo ^^^ +++
@@ -26,7 +26,7 @@ echo --- :go: Generating code
 go generate ./...
 if ! git diff --no-ext-diff --exit-code; then
   echo ^^^ +++
-  echo :x: Generated code was not commited.
+  echo :x: Generated code was not committed.
   echo "Run"
   echo "  go generate ./..."
   echo "and make a commit."

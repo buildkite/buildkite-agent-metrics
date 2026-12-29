@@ -256,7 +256,7 @@ By default metrics will be submitted to CloudWatch but the backend can be switch
 
 The CloudWatch backend supports the following arguments:
 
-- `-cloudwatch-dimensions`: A optional custom dimension in the form of `Key=Value, Key=Value`
+- `-cloudwatch-dimensions`: An optional custom dimension in the form of `Key=Value, Key=Value`
 
 ### StatsD (Datadog)
 
@@ -295,7 +295,7 @@ The New Relic backend supports the following arguments:
 
 ### OpenTelemetry
 
-The OpenTelemetry backend allows you to send metrics and traces to any OpenTelemetry-compatible using OTLP.
+The OpenTelemetry backend allows you to send metrics and traces to any OpenTelemetry-compatible system using OTLP.
 
 #### Configuration
 
@@ -420,7 +420,7 @@ The current supported sources are:
 
 #### Tests
 
-All the tests for AWS dependant resources require their corresponding auto-generated mocks. Thus,
+All the tests for AWS dependent resources require their corresponding auto-generated mocks. Thus,
 before running them, you need to generate such mocks by executing:
 
 ```bash
@@ -437,19 +437,19 @@ Buildkite > (Org) > RunningJobsCount
 Buildkite > (Org) > ScheduledJobsCount
 Buildkite > (Org) > UnfinishedJobsCount
 Buildkite > (Org) > WaitingJobsCount
-Buildkite > (Org) > IdleAgentsCount
-Buildkite > (Org) > BusyAgentsCount
+Buildkite > (Org) > IdleAgentCount
+Buildkite > (Org) > BusyAgentCount
 Buildkite > (Org) > BusyAgentPercentage
-Buildkite > (Org) > TotalAgentsCount
+Buildkite > (Org) > TotalAgentCount
 
 Buildkite > (Org, Queue) > RunningJobsCount
 Buildkite > (Org, Queue) > ScheduledJobsCount
 Buildkite > (Org, Queue) > UnfinishedJobsCount
 Buildkite > (Org, Queue) > WaitingJobsCount
-Buildkite > (Org, Queue) > IdleAgentsCount
-Buildkite > (Org, Queue) > BusyAgentsCount
+Buildkite > (Org, Queue) > IdleAgentCount
+Buildkite > (Org, Queue) > BusyAgentCount
 Buildkite > (Org, Queue) > BusyAgentPercentage
-Buildkite > (Org, Queue) > TotalAgentsCount
+Buildkite > (Org, Queue) > TotalAgentCount
 ```
 
 When a queue is specified, only that queue's metrics are published.
